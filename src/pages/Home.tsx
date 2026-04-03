@@ -12,9 +12,15 @@ export default function Home() {
 
       <Upload onUploadSuccess={() => setUploaded(true)} />
 
-      <Chat />
+      <div className="dashboard">
+        <Chat />
+        {uploaded && <Insights />}
+      </div>
 
-      {uploaded && <Insights />}
+      {/* 🔥 Footer (ADD HERE) */}
+      <footer className="footer">
+        © SpendSense | Developed by Avdhut Parab
+      </footer>
     </div>
   );
 }
