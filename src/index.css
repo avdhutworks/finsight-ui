@@ -2,15 +2,18 @@ body {
   font-family: "Inter", system-ui, Arial;
   background: #f4f7fb;
   margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
 
 .container {
   max-width: 900px;
   margin: auto;
   padding: 20px;
+  flex: 1;
 }
 
-/* 🔥 Header */
 .header {
   text-align: center;
   font-size: 32px;
@@ -19,7 +22,13 @@ body {
   color: #1a202c;
 }
 
-/* Cards */
+.footer {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 13px;
+  color: #666;
+}
+
 .card {
   background: white;
   padding: 20px;
@@ -39,7 +48,6 @@ h3 {
   margin-top: 15px;
 }
 
-/* Inputs */
 input {
   padding: 10px;
   font-size: 15px;
@@ -90,13 +98,11 @@ button:hover {
   margin-top: 10px;
 }
 
-/* Insights */
 .insight {
   font-size: 16px;
   margin-bottom: 6px;
 }
 
-/* Loader */
 .loader {
   text-align: center;
   font-size: 16px;
@@ -110,7 +116,6 @@ button:hover {
   align-items: flex-end;
 }
 
-/* 🔥 ChatGPT-like textarea */
 .chat-textarea {
   flex: 1;
   min-height: 50px;
@@ -125,17 +130,33 @@ button:hover {
   transition: border 0.2s ease;
 }
 
-/* Focus effect */
 .chat-textarea:focus {
   outline: none;
   border: 1px solid #4f46e5;
   box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.1);
 }
 
-/* Send button aligned */
 .chat-input button {
   height: 50px;
   padding: 0 18px;
   font-size: 15px;
+  border-radius: 10px;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.summary {
+  display: flex;
+  gap: 10px;
+}
+
+.card-box {
+  flex: 1;
+  background: #eef2ff;
+  padding: 10px;
   border-radius: 10px;
 }
